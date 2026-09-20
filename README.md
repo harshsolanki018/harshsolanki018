@@ -1,5 +1,5 @@
 # 💫 About Me:
-Recent BCA graduate with hands-on experience in full-stack web development using JavaScript, React.js, Node.js,<br>Express.js, and MongoDB. Skilled in building responsive and user-friendly web applications, with a strong interest in<br>modern web technologies, problem-solving, and continuous learning. Eager to contribute technical skills and grow in<br>a professional software development environment.<br>
+Recent BCA graduate with hands-on experience in full-stack web development using JavaScript, React.js, Node.js,<br>Express.js, and MongoDB. Skilled in building responsive and user-friendly web applications, with a strong interest in<br>modern web technologies, problem-solving, and continuous learning. Eager to contribute technical skills and grow in<br>a professional software development environment.<br> 
 
 
 ## 🌐 Socials:
